@@ -1,0 +1,7 @@
+com\example\finapp\ui\MainView.class
+com\example\finapp\model\FieldRow.class
+com\example\finapp\MainApp.class
+com\example\finapp\model\AppState.class
+com\example\finapp\service\Calculator.class
+com\example\finapp\model\FieldKey.class
+com\example\finapp\service\Storage.class
